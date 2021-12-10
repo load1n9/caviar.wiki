@@ -54,4 +54,4 @@ const test = new World({
 await test.start();
 ```
 run this with the unstable flag
-![](https://ibb.co/hDMhbZ8)
+![](https://i.ibb.co/RzSZfBH/Screenshot-2021-12-10-112659.png)
